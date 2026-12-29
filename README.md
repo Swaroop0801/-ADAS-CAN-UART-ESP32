@@ -56,6 +56,13 @@ ADAS-CAN-UART-ESP32/
 
 The project is developed and tested using the Wokwi online simulator.
 
+## Circuit Diagram
+
+The following image shows the ADAS hardware
+connections simulated using Wokwi.
+
+![ADAS Circuit Diagram](adas-circuit.png)
+
 ## Future Improvements
 
 - Integrate additional automotive sensors.
